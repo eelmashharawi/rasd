@@ -13,6 +13,7 @@ if [ -n "${APP_KEY}" ]; then
   php artisan route:clear || true
   php artisan view:clear || true
   php artisan migrate --force || true
+  php artisan db:seed --force || true
 fi
 
 exec apache2-foreground
