@@ -5,7 +5,10 @@ use App\Http\Controllers\Admin\PriceReportReviewController;
 use App\Http\Controllers\PriceReportController;
 use App\Http\Controllers\ProductController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AssistantController;
 
+Route::get('/assistant', [AssistantController::class, 'index'])->name('assistant.index');
+Route::post('/assistant/ask', [AssistantController::class, 'ask'])->name('assistant.ask');
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
 Route::post('/login', [AuthController::class, 'login'])->name('login.post');
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
