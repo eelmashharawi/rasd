@@ -1,59 +1,24 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+تطوير المشروع باستخدام الذكاء الاصطناعي (T)
+تم الاعتماد على أدوات الذكاء الاصطناعي كمساعد تقني خلال مراحل تطوير مشروع رصد (Rasd) لتسريع التنفيذ وضمان جودة الحلول، وشمل ذلك:
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+تحليل وإصلاح مشاكل النشر: تشخيص ومعالجة خطأ readonly database الخاص بـ SQLite عبر تعديل ملف entrypoint.sh، وضبط إعدادات HTTPS والبروكسي والجلسات للعمل بشكل مستقر على منصة Render.
 
-## About Laravel
+تطوير الميزات الأساسية: المساعدة في مراجعة وهيكلة منطق الصلاحيات (AdminMiddleware) ودورات العمليات الكاملة (CRUD) للتصنيفات والسلع والبلاغات.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+إعداد العرض والتوثيق: صياغة وتنظيم محتوى شرح المشروع، وتوليد فيديو تعريفي متكامل باستخدام NotebookLM (Video Overview).
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+الخطة المستقبلية لتطوير المشروع (V)
+قاعدة بيانات سحابية دائمة: الانتقال من SQLite المؤقتة داخل الحاوية إلى قاعدة بيانات MySQL أو PostgreSQL سحابية، لضمان حفظ البيانات بشكل دائم وعدم تأثرها بإعادة النشر.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+نظام الإشعارات والتنبيهات: إضافة إشعارات فورية (داخل النظام أو عبر البريد الإلكتروني) عند وصول بلاغات أسعار جديدة أو اعتمادها أو تغيّر الأسعار بشكل مفاجئ.
 
-## Learning Laravel
+تقارير ولوحة مؤشرات متقدمة: إضافة رسوم بيانية لتتبع حركة الأسعار، مع إمكانية تصدير التقارير بصيغة PDF و Excel.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+تطوير المساعد الذكي: ربطه مباشرة بقاعدة البيانات المحدّثة ليقدم إجابات ومقارنات أسعار دقيقة ولحظية للمستخدمين.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+تحسين الأداء وتجربة المستخدم: دعم تطبيق ويب متقدم (PWA) أو تحسين التوافق مع الهواتف، وتفعيل التخزين المؤقت (Caching) والبحث المتقدم.
+### رابط الموقع الحي (Live Demo)
+[زيارة موقع رصد](https://rasd-y4ms.onrender.com)
 
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### فيديو شرح المشروع (U)
+[مشاهدة فيديو الشرح](https://notebooklm.link.google/Vjq5kj4OCEQT)
